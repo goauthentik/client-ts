@@ -12,6 +12,7 @@ Name | Type
 `responseErrors` | { [key: string]: Array&lt;ErrorDetail&gt;; }
 `to` | string
 `finalRedirect` | boolean
+`continuousLoginHold` | boolean
 
 ## Example
 
@@ -25,6 +26,7 @@ const example = {
   "responseErrors": null,
   "to": null,
   "finalRedirect": null,
+  "continuousLoginHold": null,
 } satisfies RedirectChallenge
 
 console.log(example)

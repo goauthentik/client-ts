@@ -74,6 +74,7 @@ Name | Type
 `fields` | [Array&lt;StagePrompt&gt;](StagePrompt.md)
 `to` | string
 `finalRedirect` | boolean
+`continuousLoginHold` | boolean
 `applicationName` | string
 `applicationLaunchUrl` | string
 `invalidationFlowUrl` | string
@@ -158,6 +159,7 @@ const example = {
   "fields": null,
   "to": null,
   "finalRedirect": null,
+  "continuousLoginHold": null,
   "applicationName": null,
   "applicationLaunchUrl": null,
   "invalidationFlowUrl": null,

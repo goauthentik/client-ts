@@ -11,6 +11,7 @@ Name | Type
 `responseErrors` | { [key: string]: Array&lt;ErrorDetail&gt;; }
 `to` | string
 `finalRedirect` | boolean
+`continuousLoginHold` | boolean
 `clientId` | string
 `scope` | string
 `redirectUri` | string
@@ -31,6 +32,7 @@ const example = {
   "responseErrors": null,
   "to": null,
   "finalRedirect": null,
+  "continuousLoginHold": null,
   "clientId": null,
   "scope": null,
   "redirectUri": null,

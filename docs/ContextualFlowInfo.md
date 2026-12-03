@@ -13,6 +13,7 @@ Name | Type
 `cancelUrl` | string
 `layout` | [ContextualFlowInfoLayoutEnum](ContextualFlowInfoLayoutEnum.md)
 `messages` | [Array&lt;FlowMessage&gt;](FlowMessage.md)
+`continuousLoginHold` | boolean
 
 ## Example
 
@@ -27,6 +28,7 @@ const example = {
   "cancelUrl": null,
   "layout": null,
   "messages": null,
+  "continuousLoginHold": null,
 } satisfies ContextualFlowInfo
 
 console.log(example)

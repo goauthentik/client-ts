@@ -41,6 +41,8 @@ Name | Type
 `accessTokenValidity` | string
 `refreshTokenValidity` | string
 `refreshTokenThreshold` | string
+`refreshTokenRevokeFamilyOnReuse` | boolean
+`refreshTokenReuseGracePeriod` | string
 `includeClaimsInIdToken` | boolean
 `signingKey` | string
 `encryptionKey` | string
@@ -152,6 +154,8 @@ const example = {
   "accessTokenValidity": null,
   "refreshTokenValidity": null,
   "refreshTokenThreshold": null,
+  "refreshTokenRevokeFamilyOnReuse": null,
+  "refreshTokenReuseGracePeriod": null,
   "includeClaimsInIdToken": null,
   "signingKey": null,
   "encryptionKey": null,
